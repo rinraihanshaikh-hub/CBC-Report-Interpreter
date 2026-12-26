@@ -1,0 +1,22 @@
+
+# Ignore unnecessary files
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Ignore database and temporary uploads
+backend/history.db
+backend/temp_uploads/
+backend/uploads/
+
+# Ignore secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
